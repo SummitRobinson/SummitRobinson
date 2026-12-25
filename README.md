@@ -1,16 +1,14 @@
-## Hi there 👋
+# Morning, I'm SummitRobinson 👋
 
-<!--
-**SummitRobinson/SummitRobinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who is into reading and sci-fi novels
 
-Here are some ideas to get you started:
+**What do you work with?**
+Dart, Rust, PHP, Kotlin, Rust & WebAssembly, Rust & Linux, Go & Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys cycling and podcasts. Weekends are for side projects and long walks.
+
+**Which languages do you speak?**
+Learning Serbian & Polish.
+
+_Thanks for reading — feel free to look around._
